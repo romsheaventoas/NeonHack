@@ -29,8 +29,8 @@ class $modify(NeonPlay, PlayLayer) {
         return item;
     }
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+        bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         noclip = hitboxes = mini = false;
         speed = 1.f;
         auto win = CCDirector::get()->getWinSize();
