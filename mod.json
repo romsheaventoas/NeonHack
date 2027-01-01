@@ -1,0 +1,10 @@
+{
+  "geode": "6.2.1",
+  "gd": { "android": "2.2091", "win": "2.2091" },
+  "id": "yo.neonmenu",
+  "name": "Neon Menu",
+  "version": "v0.1.0",
+  "developer": "yo",
+  "resources": { "files": ["resources/*.png"] },
+  "description": "Menu de practica: noclip, velocidad, hitboxes y mas."
+}
