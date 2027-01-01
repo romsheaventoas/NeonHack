@@ -5,6 +5,6 @@
   "name": "Neon Menu",
   "version": "v0.1.0",
   "developer": "yo",
-  "resources": { "files": ["resources/*.png"] },
+  "resources": { "files": ["boton.png"] },
   "description": "Menu de practica: noclip, velocidad, hitboxes y mas."
 }
